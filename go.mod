@@ -1,10 +1,10 @@
 module github.com/IBM/appconfiguration-go-sdk
 
-go 1.26.0
+go 1.26.7
 
 require (
-	github.com/IBM/go-sdk-core/v5 v5.24.0
-	github.com/IBM/secrets-manager-go-sdk/v2 v2.0.22
+	github.com/IBM/go-sdk-core/v5 v5.25.5
+	github.com/IBM/secrets-manager-go-sdk/v2 v2.0.36
 	github.com/emirpasic/gods v1.18.1
 	github.com/gorilla/websocket v1.5.3
 	github.com/robfig/cron v1.2.0
@@ -15,9 +15,9 @@ require (
 )
 
 require (
-	github.com/gabriel-vasile/mimetype v1.4.15 // indirect
+	github.com/gabriel-vasile/mimetype v1.4.16 // indirect
 	github.com/go-openapi/errors v0.22.9 // indirect
-	github.com/go-openapi/strfmt v0.27.3 // indirect
+	github.com/go-openapi/strfmt v0.28.2 // indirect
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
 	github.com/go-playground/validator/v10 v10.30.5 // indirect
@@ -28,11 +28,11 @@ require (
 	github.com/leodido/go-urn v1.5.0 // indirect
 	github.com/oklog/ulid/v2 v2.1.2 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
-	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/crypto v0.57.0 // indirect
-	golang.org/x/net v0.59.0 // indirect
-	golang.org/x/sys v0.48.0 // indirect
-	golang.org/x/text v0.42.0 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
 
